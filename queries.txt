@@ -1,0 +1,9 @@
+ALTER TABLE student CHANGE id id int(5)AUTO_INCREMENT PRIMARY KEY
+
+===================================================
+ALTER TABLE student MODIFY id int(5) AUTO_INCREMENT
+
+===============================================================================
+ALTER TABLE logbook ADD FOREIGN KEY (student_id) REFERENCES student(student_id)
+
+f_supervisor_id
