@@ -1,0 +1,309 @@
+/* Shared popup and alert styling for the UMU Internship System */
+:root {
+    --popup-bg: #ffffff;
+    --popup-bg-soft: #f8fafc;
+    --popup-text: #10233f;
+    --popup-muted: #607086;
+    --popup-border: #dbe4ef;
+    --popup-shadow: 0 20px 55px rgba(15, 23, 42, 0.18);
+    --popup-accent: #c41f1f;
+    --popup-accent-2: #2563eb;
+    --popup-success: #15803d;
+    --popup-warning: #b45309;
+    --popup-danger: #b91c1c;
+    --popup-info: #0f766e;
+    --popup-radius: 18px;
+}
+
+.alert,
+.message-box,
+.noty_message,
+.noty_bar,
+.modal-content {
+    border-radius: var(--popup-radius) !important;
+    box-shadow: var(--popup-shadow) !important;
+}
+
+.alert {
+    border: 1px solid var(--popup-border) !important;
+    border-left-width: 6px !important;
+    padding: 14px 16px !important;
+    color: var(--popup-text) !important;
+    background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%) !important;
+}
+
+.alert.alert-info {
+    border-left-color: var(--popup-info) !important;
+    background: linear-gradient(180deg, #f4fffd 0%, #ecfeff 100%) !important;
+}
+
+.alert.alert-success {
+    border-left-color: var(--popup-success) !important;
+    background: linear-gradient(180deg, #f0fdf4 0%, #ecfdf5 100%) !important;
+}
+
+.alert.alert-warning {
+    border-left-color: var(--popup-warning) !important;
+    background: linear-gradient(180deg, #fffaf0 0%, #fff7ed 100%) !important;
+}
+
+.alert.alert-danger,
+.alert.alert-error {
+    border-left-color: var(--popup-danger) !important;
+    background: linear-gradient(180deg, #fff1f2 0%, #fef2f2 100%) !important;
+}
+
+.alert strong,
+.alert b {
+    color: inherit;
+}
+
+.modal-backdrop.in {
+    opacity: 0.72 !important;
+    background: radial-gradient(circle at top, rgba(15, 23, 42, 0.65) 0%, rgba(15, 23, 42, 0.82) 100%) !important;
+}
+
+.modal-content {
+    border: 1px solid var(--popup-border) !important;
+    overflow: hidden;
+}
+
+.modal-header {
+    padding: 18px 22px !important;
+    border-bottom: 1px solid rgba(219, 228, 239, 0.9) !important;
+    background: linear-gradient(135deg, #ffffff 0%, #f8fbff 100%) !important;
+}
+
+.modal-title {
+    color: var(--popup-text) !important;
+    font-weight: 800 !important;
+    letter-spacing: -0.02em;
+}
+
+.modal-body {
+    padding: 22px !important;
+    background: var(--popup-bg) !important;
+}
+
+.modal-footer {
+    padding: 16px 22px !important;
+    border-top: 1px solid rgba(219, 228, 239, 0.9) !important;
+    background: #f8fafc !important;
+}
+
+.modal .btn,
+.message-box .btn,
+.alert .btn,
+.noty_buttons button,
+.noty_buttons .btn {
+    border-radius: 999px !important;
+    border: 0 !important;
+    font-weight: 700 !important;
+    padding: 10px 16px !important;
+    box-shadow: 0 8px 16px rgba(15, 23, 42, 0.12) !important;
+    transition: transform 0.18s ease, box-shadow 0.18s ease, opacity 0.18s ease;
+}
+
+.modal .btn:hover,
+.message-box .btn:hover,
+.alert .btn:hover,
+.noty_buttons button:hover,
+.noty_buttons .btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 12px 20px rgba(15, 23, 42, 0.16) !important;
+}
+
+.btn.btn-primary,
+.btn.btn-info,
+.btn.btn-success,
+.btn.btn-warning,
+.btn.btn-danger,
+.btn.btn-default,
+.btn.btn-login,
+.btn.btn-enable,
+.btn.btn-disable {
+    border-radius: 999px;
+}
+
+.message-box {
+    overflow: hidden;
+    border: 1px solid var(--popup-border) !important;
+    background: var(--popup-bg) !important;
+}
+
+.message-box .mb-container,
+.message-box .mb-middle,
+.message-box .mb-content,
+.message-box .mb-footer {
+    border-radius: inherit;
+}
+
+.message-box .mb-title {
+    font-weight: 800;
+    color: var(--popup-text);
+}
+
+.message-box .mb-content {
+    color: var(--popup-muted);
+}
+
+.message-box-info,
+.message-box.message-box-info {
+    border-left: 6px solid var(--popup-info) !important;
+}
+
+.message-box-success,
+.message-box.message-box-success,
+.message-box.animated.info.fadeIn {
+    border-left: 6px solid var(--popup-success) !important;
+}
+
+.message-box-warning,
+.message-box.message-box-warning {
+    border-left: 6px solid var(--popup-warning) !important;
+}
+
+.message-box-danger,
+.message-box.message-box-danger,
+.message-box.animated.fail.fadeIn {
+    border-left: 6px solid var(--popup-danger) !important;
+}
+
+.noty_bar {
+    border: 1px solid rgba(219, 228, 239, 0.95) !important;
+    background: linear-gradient(135deg, #ffffff 0%, #f8fbff 100%) !important;
+    color: var(--popup-text) !important;
+    overflow: hidden;
+}
+
+.noty_message {
+    padding: 14px 16px !important;
+}
+
+.noty_text {
+    color: var(--popup-text) !important;
+    font-weight: 600;
+}
+
+.noty_buttons {
+    background: #f8fafc !important;
+    border-top: 1px solid rgba(219, 228, 239, 0.9) !important;
+    padding: 12px 14px !important;
+    text-align: right;
+}
+
+.noty_buttons button,
+.noty_buttons .btn {
+    margin-left: 8px !important;
+}
+
+.noty_type_alert,
+.noty_type_information,
+.noty_type_warning,
+.noty_type_error,
+.noty_type_success {
+    color: var(--popup-text) !important;
+}
+
+.noty_type_information {
+    border-left: 6px solid var(--popup-accent-2) !important;
+}
+
+.noty_type_success {
+    border-left: 6px solid var(--popup-success) !important;
+}
+
+.noty_type_warning {
+    border-left: 6px solid var(--popup-warning) !important;
+}
+
+.noty_type_error {
+    border-left: 6px solid var(--popup-danger) !important;
+}
+
+.noty_type_alert {
+    border-left: 6px solid var(--popup-accent) !important;
+}
+
+.umu-alert-overlay {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(15, 23, 42, 0.62);
+    backdrop-filter: blur(6px);
+    z-index: 20000;
+}
+
+.umu-alert-dialog {
+    width: min(92vw, 460px);
+    border: 1px solid rgba(219, 228, 239, 0.95);
+    border-radius: 22px;
+    overflow: hidden;
+    background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
+    box-shadow: 0 28px 70px rgba(15, 23, 42, 0.32);
+}
+
+.umu-alert-header {
+    padding: 18px 22px;
+    color: #fff;
+    background: linear-gradient(135deg, #c41f1f 0%, #8f1025 100%);
+}
+
+.umu-alert-title {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+}
+
+.umu-alert-body {
+    padding: 22px;
+    color: var(--popup-text);
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+.umu-alert-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding: 0 22px 22px;
+}
+
+.umu-alert-ok {
+    min-width: 104px;
+    padding: 11px 18px;
+    border: 0;
+    border-radius: 999px;
+    color: #fff;
+    font-weight: 800;
+    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+    box-shadow: 0 10px 20px rgba(37, 99, 235, 0.28);
+    cursor: pointer;
+}
+
+.umu-alert-ok:hover {
+    transform: translateY(-1px);
+}
+
+@media (max-width: 767px) {
+    .modal-dialog {
+        margin: 16px auto !important;
+    }
+
+    .modal-body,
+    .modal-header,
+    .modal-footer {
+        padding-left: 16px !important;
+        padding-right: 16px !important;
+    }
+
+    .alert,
+    .message-box,
+    .noty_bar {
+        border-radius: 14px !important;
+    }
+}
